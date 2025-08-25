@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?mso-application progid="Excel.Sheet"?>
+<Workbook xmlns="urn:schemas-microsoft-com:office:spreadsheet"
+xmlns:o="urn:schemas-microsoft-com:office:office"
+xmlns:x="urn:schemas-microsoft-com:office:excel"
+xmlns:ss="urn:schemas-microsoft-com:office:spreadsheet"
+xmlns:html="http://www.w3.org/TR/REC-html40">
+<Worksheet ss:Name="Table1">
+	<Table>
+		<Column ss:Index="1" ss:AutoFitWidth="0" ss:Width="110"/>
+		<Row>
+			<Cell><Data ss:Type="String">tipo</Data></Cell>
+			<Cell><Data ss:Type="String">peso_medio</Data></Cell>
+		</Row>
+
+		<Row>
+			<Cell><Data ss:Type="String">steel</Data></Cell>
+			<Cell><Data ss:Type="Number">2199.99</Data></Cell>
+		</Row>
+		<Row>
+			<Cell><Data ss:Type="String">dragon</Data></Cell>
+			<Cell><Data ss:Type="Number">2121.77</Data></Cell>
+		</Row>
+		<Row>
+			<Cell><Data ss:Type="String">ground</Data></Cell>
+			<Cell><Data ss:Type="Number">1548.39</Data></Cell>
+		</Row>
+		<Row>
+			<Cell><Data ss:Type="String">ice</Data></Cell>
+			<Cell><Data ss:Type="Number">1536.71</Data></Cell>
+		</Row>
+		<Row>
+			<Cell><Data ss:Type="String">fighting</Data></Cell>
+			<Cell><Data ss:Type="Number">1209.20</Data></Cell>
+		</Row>
+		<Row>
+			<Cell><Data ss:Type="String">rock</Data></Cell>
+			<Cell><Data ss:Type="Number">1200.03</Data></Cell>
+		</Row>
+		<Row>
+			<Cell><Data ss:Type="String">fire</Data></Cell>
+			<Cell><Data ss:Type="Number">1170.00</Data></Cell>
+		</Row>
+		<Row>
+			<Cell><Data ss:Type="String">dark</Data></Cell>
+			<Cell><Data ss:Type="Number">989.80</Data></Cell>
+		</Row>
+		<Row>
+			<Cell><Data ss:Type="String">psychic</Data></Cell>
+			<Cell><Data ss:Type="Number">971.45</Data></Cell>
+		</Row>
+		<Row>
+			<Cell><Data ss:Type="String">poison</Data></Cell>
+			<Cell><Data ss:Type="Number">926.63</Data></Cell>
+		</Row>
+		<Row>
+			<Cell><Data ss:Type="String">water</Data></Cell>
+			<Cell><Data ss:Type="Number">921.54</Data></Cell>
+		</Row>
+		<Row>
+			<Cell><Data ss:Type="String">electric</Data></Cell>
+			<Cell><Data ss:Type="Number">837.30</Data></Cell>
+		</Row>
+		<Row>
+			<Cell><Data ss:Type="String">ghost</Data></Cell>
+			<Cell><Data ss:Type="Number">693.45</Data></Cell>
+		</Row>
+		<Row>
+			<Cell><Data ss:Type="String">flying</Data></Cell>
+			<Cell><Data ss:Type="Number">666.62</Data></Cell>
+		</Row>
+		<Row>
+			<Cell><Data ss:Type="String">bug</Data></Cell>
+			<Cell><Data ss:Type="Number">643.01</Data></Cell>
+		</Row>
+		<Row>
+			<Cell><Data ss:Type="String">normal</Data></Cell>
+			<Cell><Data ss:Type="Number">632.96</Data></Cell>
+		</Row>
+		<Row>
+			<Cell><Data ss:Type="String">fairy</Data></Cell>
+			<Cell><Data ss:Type="Number">625.88</Data></Cell>
+		</Row>
+		<Row>
+			<Cell><Data ss:Type="String">grass</Data></Cell>
+			<Cell><Data ss:Type="Number">621.30</Data></Cell>
+		</Row>	</Table>
+</Worksheet>
+</Workbook>
